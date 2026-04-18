@@ -22,6 +22,7 @@ struct superblock {
   uint bmapstart;    // Block number of first free map block
 };
 
+// TODO: Follow instruction to make change of structure
 #define FSMAGIC 0x10203040
 
 #define NDIRECT 12

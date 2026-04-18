@@ -379,6 +379,8 @@ iunlockput(struct inode *ip)
 // Return the disk block address of the nth block in inode ip.
 // If there is no such block, bmap allocates one.
 // returns 0 if out of disk space.
+
+// TODO: implement doubly-indirect 
 static uint
 bmap(struct inode *ip, uint bn)
 {
@@ -422,6 +424,8 @@ bmap(struct inode *ip, uint bn)
 
 // Truncate inode (discard contents).
 // Caller must hold ip->lock.
+
+// TODO: implement doubly-indirect 
 void
 itrunc(struct inode *ip)
 {

@@ -13,6 +13,7 @@ struct file {
 #define minor(dev)  ((dev) & 0xFFFF)
 #define	mkdev(m,n)  ((uint)((m)<<16| (n)))
 
+// TODO: Follow instruction to make change of structure
 // in-memory copy of an inode
 struct inode {
   uint dev;           // Device number

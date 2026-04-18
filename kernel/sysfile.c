@@ -301,6 +301,8 @@ create(char *path, short type, short major, short minor)
   return 0;
 }
 
+// (BONUS) TODO: Check line:339
+// symlink, recursive follow the symlink
 uint64
 sys_open(void)
 {
@@ -333,6 +335,10 @@ sys_open(void)
       end_op();
       return -1;
     }
+  }
+  // (BONUS) TODO:
+  if (ip->type == T_SYMLINK && (omode & O_NOFOLLOW) == 0) {
+
   }
 
   if(ip->type == T_DEVICE && (ip->major < 0 || ip->major >= NDEV)){
@@ -502,4 +508,11 @@ sys_pipe(void)
     return -1;
   }
   return 0;
+}
+
+// (BONUS)TODO
+uint64
+sys_symlink(void) {
+  // Template return for compile
+  return -1;
 }

@@ -188,6 +188,7 @@ UPROGS=\
 	$U/_grind\
 	$U/_wc\
 	$U/_zombie\
+	$U/_symlinktest\
 
 
 
@@ -245,6 +246,11 @@ endif
 ifeq ($(LAB),fs)
 UPROGS += \
 	$U/_bigfile
+endif
+
+ifeq ($(LAB),fs)
+UPROGS += \
+	$U/_bigfile_ec
 endif
 
 
